@@ -88,7 +88,13 @@ the frontend terminal.
 
 ## Screenshots
 
-Screenshots for the assessment can be placed in [`./screenshots/`](./screenshots/).
+![Incident Tracker dashboard](./screenshots/dashboard.png)
+
+*Dashboard overview with the incident form and active incident count.*
+
+![Incident list and filters](./screenshots/incident-list.png)
+
+*Incident list showing severity, status, and delete controls.*
 
 ## AI development experience
 
