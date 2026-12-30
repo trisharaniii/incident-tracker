@@ -1,4 +1,4 @@
-# Frigga Incident Tracker
+# Incident Tracker
 
 The Frigga Incident Tracker is a Frigga Cloud Labs MERN assessment project for
 recording and managing service incidents from a single dashboard.

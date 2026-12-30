@@ -149,7 +149,7 @@ function App() {
     <main className="app-shell">
       <header className="app-header">
         <div>
-          <h1>Frigga Incident Tracker</h1>
+          <h1>Incident Tracker</h1>
           <p>DevOps incident &amp; service status dashboard</p>
         </div>
         <div className="count-badge" aria-label={`${activeCount} active, ${allIncidents.length} total`}>
