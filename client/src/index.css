@@ -1,0 +1,352 @@
+:root {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #e2e8f0;
+  background: #0f172a;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #0f172a;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button,
+select {
+  cursor: pointer;
+}
+
+.app-shell {
+  width: min(1120px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 32px 0 48px;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.app-header h1,
+.section-heading h2,
+.report-card h2 {
+  margin: 0;
+  color: #e2e8f0;
+}
+
+.app-header h1 {
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  line-height: 1.1;
+}
+
+.app-header p {
+  margin: 8px 0 0;
+  color: #94a3b8;
+}
+
+.count-badge {
+  flex: 0 0 auto;
+  padding: 10px 14px;
+  border: 1px solid #334155;
+  border-radius: 999px;
+  background: #1e293b;
+  color: #94a3b8;
+  white-space: nowrap;
+}
+
+.count-badge strong {
+  color: #38bdf8;
+}
+
+.card {
+  border: 1px solid #334155;
+  border-radius: 12px;
+  background: #1e293b;
+}
+
+.report-card {
+  padding: 20px;
+  margin-bottom: 28px;
+}
+
+.report-card h2,
+.section-heading h2 {
+  font-size: 1.25rem;
+}
+
+.incident-form {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 0.6fr;
+  gap: 16px;
+  margin-top: 16px;
+  align-items: end;
+}
+
+.incident-form label,
+.filters label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  color: #cbd5e1;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.summary-field {
+  grid-column: 1 / 4;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 10px 12px;
+  outline: none;
+}
+
+textarea {
+  resize: vertical;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.12);
+}
+
+.primary-button,
+.danger-button {
+  border: 0;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: 700;
+  padding: 10px 16px;
+}
+
+.primary-button {
+  grid-column: 1 / 4;
+  justify-self: start;
+  background: #38bdf8;
+  color: #0f172a;
+}
+
+.primary-button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.danger-button {
+  background: #ef4444;
+}
+
+.danger-button:hover {
+  background: #dc2626;
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 16px;
+}
+
+.filters {
+  display: flex;
+  gap: 12px;
+}
+
+.filters label {
+  width: 170px;
+}
+
+.incident-list {
+  display: grid;
+  gap: 12px;
+}
+
+.incident-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 20px;
+  padding: 18px;
+  align-items: center;
+}
+
+.incident-title-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.incident-title-row h3 {
+  margin: 0;
+  color: #e2e8f0;
+  font-size: 1.05rem;
+}
+
+.incident-summary {
+  margin: 10px 0 0;
+  color: #cbd5e1;
+  line-height: 1.55;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 5px 9px;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+
+.service-chip {
+  border: 1px solid #475569;
+  color: #bae6fd;
+  background: #334155;
+}
+
+.severity-chip {
+  background: #475569;
+  color: #e2e8f0;
+}
+
+.sev-high {
+  background: #9a3412;
+  color: #ffedd5;
+}
+
+.sev-critical {
+  background: #ef4444;
+  color: #fff;
+}
+
+.incident-actions {
+  display: grid;
+  grid-template-columns: auto 150px auto;
+  align-items: center;
+  gap: 10px;
+}
+
+.status-select {
+  padding: 9px 10px;
+}
+
+.state-message,
+.error-state {
+  border-radius: 10px;
+  padding: 18px;
+  text-align: center;
+}
+
+.state-message {
+  border: 1px solid #334155;
+  color: #94a3b8;
+  background: #1e293b;
+}
+
+.error-state {
+  margin-bottom: 12px;
+  border: 1px solid rgba(239, 68, 68, 0.65);
+  color: #fecaca;
+  background: rgba(239, 68, 68, 0.12);
+}
+
+@media (max-width: 760px) {
+  .app-shell {
+    width: min(100% - 24px, 1120px);
+    padding-top: 20px;
+  }
+
+  .app-header,
+  .section-heading {
+    align-items: flex-start;
+  }
+
+  .app-header {
+    flex-direction: column;
+  }
+
+  .incident-form {
+    grid-template-columns: 1fr;
+  }
+
+  .summary-field,
+  .primary-button {
+    grid-column: 1;
+  }
+
+  .primary-button {
+    width: 100%;
+  }
+
+  .section-heading {
+    flex-direction: column;
+  }
+
+  .filters {
+    width: 100%;
+  }
+
+  .filters label {
+    width: 50%;
+  }
+
+  .incident-card {
+    grid-template-columns: 1fr;
+  }
+
+  .incident-actions {
+    grid-template-columns: auto 1fr auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .filters,
+  .incident-actions {
+    flex-direction: column;
+  }
+
+  .filters {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .filters label {
+    width: 100%;
+  }
+
+  .incident-actions {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .severity-chip {
+    justify-self: start;
+  }
+}
